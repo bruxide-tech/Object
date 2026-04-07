@@ -1,0 +1,5 @@
+{
+  "name": "Liquid Hand Art",
+  "description": "A real-time interactive hand gesture tracking system that generates fluid, glowing liquid particles reacting to your movements.",
+  "requestFramePermissions": ["camera"]
+}
